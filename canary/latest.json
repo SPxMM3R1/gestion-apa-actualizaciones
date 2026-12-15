@@ -1,15 +1,15 @@
 {
-  "version": "0.4.2",
-  "notes": "### Ingreso\n\n- **Resultado sin límite propio**: solo el de Excel (32.767 caracteres por celda); los borradores guardan el resultado completo. El cuadro del resultado es grande (unas 17 líneas) y se puede agrandar.\n- **Completar informe** ya no mete en el resultado el folio ni la fecha de solicitud cuando el diagnóstico sigue en la segunda página con el encabezado repetido, ni cuando vienen en un cuadro de texto; el diagnóstico continúa.\n- El patólogo sugerido ya no puede salir como «Fecha de solicitud» o una fecha si ese bloque queda junto a la firma.\n- **Citologías y autopsias**: busca el Word C26-… (citología, PAP) o A26-… (autopsia, necropsia) según la muestra del caso; si no hay B con ese número usa el que exista, y con dos del mismo número, el del nombre del Excel.\n- Al leer un Word se omiten la copia repetida de los cuadros de texto, los códigos de campo y el texto borrado.",
-  "pub_date": "2026-12-15T17:40:29.330Z",
+  "version": "0.4.3",
+  "notes": "### Entrega de láminas\n\n- Abre en **Todo**: todo lo entregado, agrupado por caso, con láminas, tacos, primera y última entrega y a quién se entregó, de todas las fechas y equipos.\n- Hoy, Ayer, el selector de fecha y la búsqueda de folio siguen disponibles; la tabla por caso usa todo el ancho.",
+  "pub_date": "2026-12-15T18:09:17.912Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaWNRbURoT1dRcGhQWkd0TE1MSVBKdlpROWJqMFkvcXJacy9tdlBpS2JINzVmSWVGZDF5bFV2VlRyeWdVNk9lbjhGM1JJYnQyR0ppMFN6T1lid01vcHJaV2xVYmttWncwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzU2NDIyCWZpbGU6R2VzdGnDs24gQVBBIC0gVGllbXBvcyBkZSByZXNwdWVzdGFfMC40LjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNC4yCk9jaHczdi9IbktWOW1HbEgvcmhNbC9hSk5DTWZNSlJFUjR4Tk1FSytUVm4zVGhSZGtWdzc2RkF3R3lpUCtjM3I5T3hMUDFQaDhpUkt0Qi9KbERsVEJnPT0K",
-      "url": "https://api.github.com/repos/SPxMM3R1/gestion-apa-actualizaciones/releases/assets/886349740"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaWNRbURoT1dRcG51Q1pmM0NsZ0R6aWFDRkVRS055VHc5UDFnUWIrZ0N1QjhRemg1dHdlQnI2TXJSWDVvZ3dtcXFxd3B5M1NkS3hZcjBNMWxlZ20vdVpheTFsN3FXbGdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzU4MTUyCWZpbGU6R2VzdGnDs24gQVBBIC0gVGllbXBvcyBkZSByZXNwdWVzdGFfMC40LjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNC4zCjgrU1QrWlI2M1VRVnhDd0RpK09PV0lXR2tiUGpHTndrWWRPU1FZOVpURUtOR3ZkU3pEaGFsaEFKV1c2dWFRbFRhZ1ZZQ2ZDU1VCT2hBSzhhbmVsT0FnPT0K",
+      "url": "https://api.github.com/repos/SPxMM3R1/gestion-apa-actualizaciones/releases/assets/886460593"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaWNRbURoT1dRcGhQWkd0TE1MSVBKdlpROWJqMFkvcXJacy9tdlBpS2JINzVmSWVGZDF5bFV2VlRyeWdVNk9lbjhGM1JJYnQyR0ppMFN6T1lid01vcHJaV2xVYmttWncwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzU2NDIyCWZpbGU6R2VzdGnDs24gQVBBIC0gVGllbXBvcyBkZSByZXNwdWVzdGFfMC40LjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNC4yCk9jaHczdi9IbktWOW1HbEgvcmhNbC9hSk5DTWZNSlJFUjR4Tk1FSytUVm4zVGhSZGtWdzc2RkF3R3lpUCtjM3I5T3hMUDFQaDhpUkt0Qi9KbERsVEJnPT0K",
-      "url": "https://api.github.com/repos/SPxMM3R1/gestion-apa-actualizaciones/releases/assets/886349740"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaWNRbURoT1dRcG51Q1pmM0NsZ0R6aWFDRkVRS055VHc5UDFnUWIrZ0N1QjhRemg1dHdlQnI2TXJSWDVvZ3dtcXFxd3B5M1NkS3hZcjBNMWxlZ20vdVpheTFsN3FXbGdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzU4MTUyCWZpbGU6R2VzdGnDs24gQVBBIC0gVGllbXBvcyBkZSByZXNwdWVzdGFfMC40LjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNC4zCjgrU1QrWlI2M1VRVnhDd0RpK09PV0lXR2tiUGpHTndrWWRPU1FZOVpURUtOR3ZkU3pEaGFsaEFKV1c2dWFRbFRhZ1ZZQ2ZDU1VCT2hBSzhhbmVsT0FnPT0K",
+      "url": "https://api.github.com/repos/SPxMM3R1/gestion-apa-actualizaciones/releases/assets/886460593"
     }
   }
 }
