@@ -1,15 +1,15 @@
 {
-  "version": "0.4.3",
-  "notes": "### Entrega de láminas\n\n- Abre en **Todo**: todo lo entregado, agrupado por caso, con láminas, tacos, primera y última entrega y a quién se entregó, de todas las fechas y equipos.\n- Hoy, Ayer, el selector de fecha y la búsqueda de folio siguen disponibles; la tabla por caso usa todo el ancho.",
-  "pub_date": "2026-12-15T18:09:17.912Z",
+  "version": "0.4.4",
+  "notes": "### Entrega de láminas y Trazabilidad\n\n- Las biopsias de un solo taco, que se etiquetan sin taco (por ejemplo B263533M), se muestran como **«Taco único»** en vez de «Sin taco».",
+  "pub_date": "2026-12-15T18:55:06.658Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaWNRbURoT1dRcG51Q1pmM0NsZ0R6aWFDRkVRS055VHc5UDFnUWIrZ0N1QjhRemg1dHdlQnI2TXJSWDVvZ3dtcXFxd3B5M1NkS3hZcjBNMWxlZ20vdVpheTFsN3FXbGdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzU4MTUyCWZpbGU6R2VzdGnDs24gQVBBIC0gVGllbXBvcyBkZSByZXNwdWVzdGFfMC40LjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNC4zCjgrU1QrWlI2M1VRVnhDd0RpK09PV0lXR2tiUGpHTndrWWRPU1FZOVpURUtOR3ZkU3pEaGFsaEFKV1c2dWFRbFRhZ1ZZQ2ZDU1VCT2hBSzhhbmVsT0FnPT0K",
-      "url": "https://api.github.com/repos/SPxMM3R1/gestion-apa-actualizaciones/releases/assets/886460593"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaWNRbURoT1dRcHR2RXZMdUo3VUJiV0Q4aVlZQ0dJUU81Vm56UWljMVpjOGNGT3RhR01KbkNvZDJFYjV3R3JPSVR4OG1TVGZHZldxYWpISmluVW4rV2FRcVZ0dXZGaWdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzYwOTAwCWZpbGU6R2VzdGnDs24gQVBBIC0gVGllbXBvcyBkZSByZXNwdWVzdGFfMC40LjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNC40CldXamJlVjFRSkFvclJYUkVPVHd6MGJKbHJDcVFJaVVucTlPQ1k3Qytma1VGOGhQUlkwVStuNlRiOEJEZ09sRFQyamJHbDVrNFJuVVZRVXhtazB3SENBPT0K",
+      "url": "https://api.github.com/repos/SPxMM3R1/gestion-apa-actualizaciones/releases/assets/886636234"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaWNRbURoT1dRcG51Q1pmM0NsZ0R6aWFDRkVRS055VHc5UDFnUWIrZ0N1QjhRemg1dHdlQnI2TXJSWDVvZ3dtcXFxd3B5M1NkS3hZcjBNMWxlZ20vdVpheTFsN3FXbGdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzU4MTUyCWZpbGU6R2VzdGnDs24gQVBBIC0gVGllbXBvcyBkZSByZXNwdWVzdGFfMC40LjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNC4zCjgrU1QrWlI2M1VRVnhDd0RpK09PV0lXR2tiUGpHTndrWWRPU1FZOVpURUtOR3ZkU3pEaGFsaEFKV1c2dWFRbFRhZ1ZZQ2ZDU1VCT2hBSzhhbmVsT0FnPT0K",
-      "url": "https://api.github.com/repos/SPxMM3R1/gestion-apa-actualizaciones/releases/assets/886460593"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaWNRbURoT1dRcHR2RXZMdUo3VUJiV0Q4aVlZQ0dJUU81Vm56UWljMVpjOGNGT3RhR01KbkNvZDJFYjV3R3JPSVR4OG1TVGZHZldxYWpISmluVW4rV2FRcVZ0dXZGaWdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzYwOTAwCWZpbGU6R2VzdGnDs24gQVBBIC0gVGllbXBvcyBkZSByZXNwdWVzdGFfMC40LjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNC40CldXamJlVjFRSkFvclJYUkVPVHd6MGJKbHJDcVFJaVVucTlPQ1k3Qytma1VGOGhQUlkwVStuNlRiOEJEZ09sRFQyamJHbDVrNFJuVVZRVXhtazB3SENBPT0K",
+      "url": "https://api.github.com/repos/SPxMM3R1/gestion-apa-actualizaciones/releases/assets/886636234"
     }
   }
 }
