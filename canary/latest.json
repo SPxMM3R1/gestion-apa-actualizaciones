@@ -1,15 +1,15 @@
 {
-  "version": "0.4.8",
-  "notes": "### Informes\n\n- **«Editar formato» ahora se edita directamente sobre la hoja de la vista previa**, como en Word: clic en un bloque para cambiar tamaño de letra, negrita y alineación (y el interlineado de macro y micro); clic en un espacio punteado y Enter/Borrar para agregar o quitar líneas en blanco; regla para los márgenes y la posición de los datos del paciente; «⇕ Firma y pie» se arrastra para subirla o bajarla.\n- Los textos fijos (rótulos como «ANTECEDENTE CLÍNICO:» o «AÑOS») se reescriben en la misma hoja. Los que la app vuelve a leer en los informes (folio, diagnóstico, firma y fechas) deben conservar su palabra clave.\n- Deshacer, Restaurar base, Ajustes precisos, Cancelar y Guardar formato. Con el formato base el Word sale igual que antes.\n\n### Estadísticas\n\n- El detalle mensual de Especímenes ya no queda cortado: se ven todas las columnas.\n- Nuevo botón **«Ver detalle por biopsia»**: abre una ventana grande con la tabla por folio igual que el Excel (tacos, láminas, técnicas especiales, IHQ, resumen, estado, revisión y nota), con buscador de folio y filtro «Solo para revisión».\n- El menú lateral marca «Especímenes» cuando la sección está abierta.",
-  "pub_date": "2026-12-17T13:31:02.979Z",
+  "version": "0.4.9",
+  "notes": "### Informes\n\n- **«Editar formato» ahora se usa como Word**: la hoja queda editable sin marcos; se pone el cursor o se selecciona texto (también varios bloques) y la barra cambia tamaño, negrita, alineación e interlineado.\n- Atajos de Word: Ctrl+N negrita, Ctrl+Q/T/D/J alineación, Ctrl+] y Ctrl+[ tamaño, Ctrl+Z / Ctrl+Y deshacer y rehacer, Ctrl+G guardar.\n- Enter agrega y Borrar quita líneas en blanco; los textos fijos se reescriben escribiendo encima; botón ¶ muestra las marcas de párrafo; regla al estilo de Word.",
+  "pub_date": "2026-12-17T16:36:24.094Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaWNRbURoT1dRcGhXRE8xVExja1l5bi9YaXUwNldXSWVXanpZVTlwRE41cUVRVjZUWWF5WU5CR0lNUkJZRjUveWVPSXhUMjNxMmtnMWoyNGwwUElGMU5BOVBaaHk1c2dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTE0MjU3CWZpbGU6R2VzdGnDs24gQVBBIC0gVGllbXBvcyBkZSByZXNwdWVzdGFfMC40LjhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNC44CkcrTDF5NFg4WUxlb1dFK1htS0FHbWVMeEo5L3pQYkpackQxWWEvaGRjdnMweTJVd3JQMXpwQXMxaGpoY1RRVGppTHpScmhHMTBPYWhLTVFQWnkzUENRPT0K",
-      "url": "https://api.github.com/repos/SPxMM3R1/gestion-apa-actualizaciones/releases/assets/895977604"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaWNRbURoT1dRcGxDUXBWOUVJTXBGUXY4MkM2RFdYV2dHL0hQODJ5cFRtTHlURjRncCs1NXBaTmJDUUhDaWswZEx5bVRtYml1VHJYZ3VhN01pZ0NkcmgvVlpFMnlHY2djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTI1Mzc4CWZpbGU6R2VzdGnDs24gQVBBIC0gVGllbXBvcyBkZSByZXNwdWVzdGFfMC40LjlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNC45CkpxWTltS0t3SHNLeHA0dmx1WTBMOGdrVlo0VnY1UFZydFJ6QTJIQUxXQ3FZN0tZTU1hYldjT2IyL1JOVWZjRk42aWk0WjRJTUtSdzhwT09QRnpaekFnPT0K",
+      "url": "https://api.github.com/repos/SPxMM3R1/gestion-apa-actualizaciones/releases/assets/896742727"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaWNRbURoT1dRcGhXRE8xVExja1l5bi9YaXUwNldXSWVXanpZVTlwRE41cUVRVjZUWWF5WU5CR0lNUkJZRjUveWVPSXhUMjNxMmtnMWoyNGwwUElGMU5BOVBaaHk1c2dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTE0MjU3CWZpbGU6R2VzdGnDs24gQVBBIC0gVGllbXBvcyBkZSByZXNwdWVzdGFfMC40LjhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNC44CkcrTDF5NFg4WUxlb1dFK1htS0FHbWVMeEo5L3pQYkpackQxWWEvaGRjdnMweTJVd3JQMXpwQXMxaGpoY1RRVGppTHpScmhHMTBPYWhLTVFQWnkzUENRPT0K",
-      "url": "https://api.github.com/repos/SPxMM3R1/gestion-apa-actualizaciones/releases/assets/895977604"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaWNRbURoT1dRcGxDUXBWOUVJTXBGUXY4MkM2RFdYV2dHL0hQODJ5cFRtTHlURjRncCs1NXBaTmJDUUhDaWswZEx5bVRtYml1VHJYZ3VhN01pZ0NkcmgvVlpFMnlHY2djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTI1Mzc4CWZpbGU6R2VzdGnDs24gQVBBIC0gVGllbXBvcyBkZSByZXNwdWVzdGFfMC40LjlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNC45CkpxWTltS0t3SHNLeHA0dmx1WTBMOGdrVlo0VnY1UFZydFJ6QTJIQUxXQ3FZN0tZTU1hYldjT2IyL1JOVWZjRk42aWk0WjRJTUtSdzhwT09QRnpaekFnPT0K",
+      "url": "https://api.github.com/repos/SPxMM3R1/gestion-apa-actualizaciones/releases/assets/896742727"
     }
   }
 }
