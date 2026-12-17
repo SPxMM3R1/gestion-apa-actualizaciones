@@ -1,15 +1,15 @@
 {
-  "version": "0.4.10",
-  "notes": "### Informes\n\n- **Cada punto de la hoja se puede mover** en «Editar formato»: INFORME y FECHA, título, datos del paciente, títulos y texto de macro, micro y diagnóstico tienen su barrita «⇕» para subirlos o bajarlos, y Enter / Borrar agregan o quitan espacio en cualquier parte.\n- Nuevo «Espacio entre párrafos» del macro y microscópico en la barra. Con el formato base el Word sale igual que antes.\n- El **diagnóstico se escribe siempre en mayúsculas** (al tipear, en la vista previa y en el Word).\n- El **Word se guarda con el folio y el nombre completo** («B26-3104 NOMBRE APELLIDOS.docx»). Si había un Word del folio con otro nombre, se reemplaza y el anterior queda en «Versiones anteriores».",
-  "pub_date": "2026-12-17T17:36:04.567Z",
+  "version": "0.4.11",
+  "notes": "### Rutas del servicio\n\n- Al elegir un archivo o carpeta de destino (Excel de estadística, entregas OCR, carpetas de informes PDF, Word e Informes sin validar, conteo de técnicas, Especímenes, archivo histórico) **queda anotado en la carpeta de Gestión APA**.\n- Un equipo que no tiene una ruta (por ejemplo, recién instalado) **la toma sola** si la alcanza, avisa cuáles tomó y recarga la pantalla una vez.\n- Un equipo con su propia ruta no se toca: **Opciones › Datos compartidos › Rutas del servicio** muestra cada ruta, quién la eligió y un botón «Usar la del servicio». Los respaldos siguen siendo de cada equipo.\n\n### Etiquetas\n\n- Un clic sobre la vista previa ya **no mueve los campos** ni bloquea la impresión: solo cuenta un arrastre deliberado.\n- Si la plantilla quedó con cambios sin guardar, aparece **«Descartar cambios de plantilla y volver a imprimir»**.",
+  "pub_date": "2026-12-17T20:43:15.587Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaWNRbURoT1dRcHM3SE5kZDNJRVlZdWdrcUt2WStQa0k3cU40NzFuYWV2MGpGenpsN0w5OGJ1WFNWTER4ZUdGYTN0bUIzWWg5L1E0S2oyMW1YUFZRT3JQZm1aQVY5MHdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTI4OTU4CWZpbGU6R2VzdGnDs24gQVBBIC0gVGllbXBvcyBkZSByZXNwdWVzdGFfMC40LjEwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjQuMTAKVnB3cWhUV3h0SysvOUNjQWUwTHpSSURnNUZOYnhJQVlzazdLa0dEb1pESlNqaVdQNW9pQkxGVzFpL1lTeEhJc1lqTjFuZWwzN0JzWmNsNmpVN3I1RFE9PQo=",
-      "url": "https://api.github.com/repos/SPxMM3R1/gestion-apa-actualizaciones/releases/assets/896996233"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaWNRbURoT1dRcGdNUHhnajl4OEorY3pqcy81S2FlU0U1cngydkdZbmFFOWJpZXhFOGNmNDQyUjVkMGFFVEFOT0xQR0hFWE5FVlFJUUpvY01QdVdHNEZYSlYyblJVdWc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTQwMTg5CWZpbGU6R2VzdGnDs24gQVBBIC0gVGllbXBvcyBkZSByZXNwdWVzdGFfMC40LjExX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjQuMTEKbWcxOU9yVVBGdjlaR2MwZlQ5MkVCMXh0ZnhoaGRvNnAwREhMeDBIN1JjckJpeFAxNE9iL2ZEQ3lwTzFNeHpML3ZkRXZuMkxGMjhJQjVrZXppU2x6Q3c9PQo=",
+      "url": "https://api.github.com/repos/SPxMM3R1/gestion-apa-actualizaciones/releases/assets/897747226"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaWNRbURoT1dRcHM3SE5kZDNJRVlZdWdrcUt2WStQa0k3cU40NzFuYWV2MGpGenpsN0w5OGJ1WFNWTER4ZUdGYTN0bUIzWWg5L1E0S2oyMW1YUFZRT3JQZm1aQVY5MHdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTI4OTU4CWZpbGU6R2VzdGnDs24gQVBBIC0gVGllbXBvcyBkZSByZXNwdWVzdGFfMC40LjEwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjQuMTAKVnB3cWhUV3h0SysvOUNjQWUwTHpSSURnNUZOYnhJQVlzazdLa0dEb1pESlNqaVdQNW9pQkxGVzFpL1lTeEhJc1lqTjFuZWwzN0JzWmNsNmpVN3I1RFE9PQo=",
-      "url": "https://api.github.com/repos/SPxMM3R1/gestion-apa-actualizaciones/releases/assets/896996233"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaWNRbURoT1dRcGdNUHhnajl4OEorY3pqcy81S2FlU0U1cngydkdZbmFFOWJpZXhFOGNmNDQyUjVkMGFFVEFOT0xQR0hFWE5FVlFJUUpvY01QdVdHNEZYSlYyblJVdWc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTQwMTg5CWZpbGU6R2VzdGnDs24gQVBBIC0gVGllbXBvcyBkZSByZXNwdWVzdGFfMC40LjExX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjQuMTEKbWcxOU9yVVBGdjlaR2MwZlQ5MkVCMXh0ZnhoaGRvNnAwREhMeDBIN1JjckJpeFAxNE9iL2ZEQ3lwTzFNeHpML3ZkRXZuMkxGMjhJQjVrZXppU2x6Q3c9PQo=",
+      "url": "https://api.github.com/repos/SPxMM3R1/gestion-apa-actualizaciones/releases/assets/897747226"
     }
   }
 }
