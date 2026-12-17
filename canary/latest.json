@@ -1,15 +1,15 @@
 {
-  "version": "0.4.6",
-  "notes": "### Informes\n\n- Al **marcar informado** o **validar**, el folio y sus conteos (HE, INC, IHQ, PAS, GM, AB y otras técnicas) se guardan en el Excel «Conteos de tecnicas.xlsx» del equipo. En Opciones › «Excel de conteos» se puede elegir una carpeta compartida para tener además un Excel con los casos de todos los equipos.\n- Nuevo botón **«Editar formato»** junto a «Guardar Word»: márgenes, líneas en blanco, interlineado, tamaños de letra y posición de la firma. La vista previa cambia al momento, los Word siguientes salen con ese formato y se comparte con los otros equipos. Los campos y su orden no cambian.\n\n### Estadísticas\n\n- Nueva categoría **Estadísticas › Especímenes**: lee los Word y PDF de un año y cuenta tacos, láminas, técnicas especiales e IHQ por biopsia, con detalle mensual, proyección del año y folios para revisión. Se cruza con la Estadística de Ingreso y descarga un Excel sin nombres, RUN ni rutas.",
-  "pub_date": "2026-12-17T00:20:58.498Z",
+  "version": "0.4.7",
+  "notes": "### Estadísticas\n\n- Especímenes puede seguir completando un Excel de conteo existente: se elige en «Excel de conteo» y **«Agregar folios nuevos»** suma a la hoja del año solo los folios que todavía no están. Las filas existentes (incluidas las correcciones a mano) y las otras hojas no se tocan; el resumen, el detalle mensual y la proyección quedan como lo que había más lo nuevo.\n- Antes de escribir queda una copia «(respaldo).xlsx» junto al archivo, y si el Excel está abierto no se escribe nada.\n- El listado «test.xls» ahora se llama **«Externos»**.",
+  "pub_date": "2026-12-17T12:19:21.378Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaWNRbURoT1dRcG1CVTAxaFZURC8yU29iMW96RVJhQVlXTjJEMkNVZTlUcnE5V3RYVjVhYmdhem9WVWdGZk0xNXFvUTdBaWVYNCtad3QraWdFTGZwZkx5SGZPZkVwTndzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDY2ODUzCWZpbGU6R2VzdGnDs24gQVBBIC0gVGllbXBvcyBkZSByZXNwdWVzdGFfMC40LjZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNC42CmtmZHBqVU5QYVlMTDVjWU05QmJueTlpUmRGcEwzTW5hZlhsd3NkaDJ0SFNCYzdZU2hxOVZtdkQ5KzFoSWpCZS9xYllvcVJES3N3RlhaTVV5TTN5UURBPT0K",
-      "url": "https://api.github.com/repos/SPxMM3R1/gestion-apa-actualizaciones/releases/assets/893150029"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaWNRbURoT1dRcHJLQk9JUytrN1ZUdnk1OWdDNENOa1o5QWlURnEvNEdQY3kvZVU4eGNrcWNuMVNNN0tLWXBGYjdxaTBDZUtBTEQ3dkEwdk83NVRtQktOYWZ1U0VWT0F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTA5OTU2CWZpbGU6R2VzdGnDs24gQVBBIC0gVGllbXBvcyBkZSByZXNwdWVzdGFfMC40LjdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNC43ClVsQlVTNWR0MStvOGhuZ2NITXJMYkxPa1FSK3NsUWRIbVdlTUVpY2VTRmQyRmkzdHY5ODJmZTZTbUtEY3dmMWRnbGh5d2FzNFlvbSs0MFJWeEFtYUN3PT0K",
+      "url": "https://api.github.com/repos/SPxMM3R1/gestion-apa-actualizaciones/releases/assets/895701922"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaWNRbURoT1dRcG1CVTAxaFZURC8yU29iMW96RVJhQVlXTjJEMkNVZTlUcnE5V3RYVjVhYmdhem9WVWdGZk0xNXFvUTdBaWVYNCtad3QraWdFTGZwZkx5SGZPZkVwTndzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDY2ODUzCWZpbGU6R2VzdGnDs24gQVBBIC0gVGllbXBvcyBkZSByZXNwdWVzdGFfMC40LjZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNC42CmtmZHBqVU5QYVlMTDVjWU05QmJueTlpUmRGcEwzTW5hZlhsd3NkaDJ0SFNCYzdZU2hxOVZtdkQ5KzFoSWpCZS9xYllvcVJES3N3RlhaTVV5TTN5UURBPT0K",
-      "url": "https://api.github.com/repos/SPxMM3R1/gestion-apa-actualizaciones/releases/assets/893150029"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaWNRbURoT1dRcHJLQk9JUytrN1ZUdnk1OWdDNENOa1o5QWlURnEvNEdQY3kvZVU4eGNrcWNuMVNNN0tLWXBGYjdxaTBDZUtBTEQ3dkEwdk83NVRtQktOYWZ1U0VWT0F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTA5OTU2CWZpbGU6R2VzdGnDs24gQVBBIC0gVGllbXBvcyBkZSByZXNwdWVzdGFfMC40LjdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNC43ClVsQlVTNWR0MStvOGhuZ2NITXJMYkxPa1FSK3NsUWRIbVdlTUVpY2VTRmQyRmkzdHY5ODJmZTZTbUtEY3dmMWRnbGh5d2FzNFlvbSs0MFJWeEFtYUN3PT0K",
+      "url": "https://api.github.com/repos/SPxMM3R1/gestion-apa-actualizaciones/releases/assets/895701922"
     }
   }
 }
