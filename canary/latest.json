@@ -1,15 +1,15 @@
 {
-  "version": "0.4.5",
-  "notes": "### Etiquetas\n\n- Etiquetas por lote tiene la opción **«Solo números (1, 2, 3…)»** para nombrar los tacos. El código queda como B263123-1Z y se lee bien al escanear.",
-  "pub_date": "2026-12-16T14:05:48.676Z",
+  "version": "0.4.6",
+  "notes": "### Informes\n\n- Al **marcar informado** o **validar**, el folio y sus conteos (HE, INC, IHQ, PAS, GM, AB y otras técnicas) se guardan en el Excel «Conteos de tecnicas.xlsx» del equipo. En Opciones › «Excel de conteos» se puede elegir una carpeta compartida para tener además un Excel con los casos de todos los equipos.\n- Nuevo botón **«Editar formato»** junto a «Guardar Word»: márgenes, líneas en blanco, interlineado, tamaños de letra y posición de la firma. La vista previa cambia al momento, los Word siguientes salen con ese formato y se comparte con los otros equipos. Los campos y su orden no cambian.\n\n### Estadísticas\n\n- Nueva categoría **Estadísticas › Especímenes**: lee los Word y PDF de un año y cuenta tacos, láminas, técnicas especiales e IHQ por biopsia, con detalle mensual, proyección del año y folios para revisión. Se cruza con la Estadística de Ingreso y descarga un Excel sin nombres, RUN ni rutas.",
+  "pub_date": "2026-12-17T00:20:58.498Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaWNRbURoT1dRcGpjbEFlaXNHTjVtS1IwMkdSNXdyc205TzJBUndkYWdyQzVXWHdKRHlVeG1URkFDQXEwMUs1ZUVTRXllN1NIaHBBRExiV0MwUCsreEhKYVlCcDZxU1FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDI5OTQyCWZpbGU6R2VzdGnDs24gQVBBIC0gVGllbXBvcyBkZSByZXNwdWVzdGFfMC40LjVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNC41Cm5SbFFJUGJKUDg4ZG13M1JYdlRtUXZ5YitrQmxhcWJMZ0wwbTVDdTZCZFMyM1Qrb1NZQk5lKytwTzZYYlF3RnlUdXV1TjJzRThhYzYzZEd2aDY0TURnPT0K",
-      "url": "https://api.github.com/repos/SPxMM3R1/gestion-apa-actualizaciones/releases/assets/890756350"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaWNRbURoT1dRcG1CVTAxaFZURC8yU29iMW96RVJhQVlXTjJEMkNVZTlUcnE5V3RYVjVhYmdhem9WVWdGZk0xNXFvUTdBaWVYNCtad3QraWdFTGZwZkx5SGZPZkVwTndzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDY2ODUzCWZpbGU6R2VzdGnDs24gQVBBIC0gVGllbXBvcyBkZSByZXNwdWVzdGFfMC40LjZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNC42CmtmZHBqVU5QYVlMTDVjWU05QmJueTlpUmRGcEwzTW5hZlhsd3NkaDJ0SFNCYzdZU2hxOVZtdkQ5KzFoSWpCZS9xYllvcVJES3N3RlhaTVV5TTN5UURBPT0K",
+      "url": "https://api.github.com/repos/SPxMM3R1/gestion-apa-actualizaciones/releases/assets/893150029"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaWNRbURoT1dRcGpjbEFlaXNHTjVtS1IwMkdSNXdyc205TzJBUndkYWdyQzVXWHdKRHlVeG1URkFDQXEwMUs1ZUVTRXllN1NIaHBBRExiV0MwUCsreEhKYVlCcDZxU1FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDI5OTQyCWZpbGU6R2VzdGnDs24gQVBBIC0gVGllbXBvcyBkZSByZXNwdWVzdGFfMC40LjVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNC41Cm5SbFFJUGJKUDg4ZG13M1JYdlRtUXZ5YitrQmxhcWJMZ0wwbTVDdTZCZFMyM1Qrb1NZQk5lKytwTzZYYlF3RnlUdXV1TjJzRThhYzYzZEd2aDY0TURnPT0K",
-      "url": "https://api.github.com/repos/SPxMM3R1/gestion-apa-actualizaciones/releases/assets/890756350"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaWNRbURoT1dRcG1CVTAxaFZURC8yU29iMW96RVJhQVlXTjJEMkNVZTlUcnE5V3RYVjVhYmdhem9WVWdGZk0xNXFvUTdBaWVYNCtad3QraWdFTGZwZkx5SGZPZkVwTndzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDY2ODUzCWZpbGU6R2VzdGnDs24gQVBBIC0gVGllbXBvcyBkZSByZXNwdWVzdGFfMC40LjZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNC42CmtmZHBqVU5QYVlMTDVjWU05QmJueTlpUmRGcEwzTW5hZlhsd3NkaDJ0SFNCYzdZU2hxOVZtdkQ5KzFoSWpCZS9xYllvcVJES3N3RlhaTVV5TTN5UURBPT0K",
+      "url": "https://api.github.com/repos/SPxMM3R1/gestion-apa-actualizaciones/releases/assets/893150029"
     }
   }
 }
