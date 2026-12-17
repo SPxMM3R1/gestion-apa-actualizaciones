@@ -1,15 +1,15 @@
 {
-  "version": "0.4.11",
-  "notes": "### Rutas del servicio\n\n- Al elegir un archivo o carpeta de destino (Excel de estadística, entregas OCR, carpetas de informes PDF, Word e Informes sin validar, conteo de técnicas, Especímenes, archivo histórico) **queda anotado en la carpeta de Gestión APA**.\n- Un equipo que no tiene una ruta (por ejemplo, recién instalado) **la toma sola** si la alcanza, avisa cuáles tomó y recarga la pantalla una vez.\n- Un equipo con su propia ruta no se toca: **Opciones › Datos compartidos › Rutas del servicio** muestra cada ruta, quién la eligió y un botón «Usar la del servicio». Los respaldos siguen siendo de cada equipo.\n\n### Etiquetas\n\n- Un clic sobre la vista previa ya **no mueve los campos** ni bloquea la impresión: solo cuenta un arrastre deliberado.\n- Si la plantilla quedó con cambios sin guardar, aparece **«Descartar cambios de plantilla y volver a imprimir»**.",
-  "pub_date": "2026-12-17T20:43:15.587Z",
+  "version": "0.4.12",
+  "notes": "### Etiquetas\n\n- **Copias por taco en el lote**: cada folio agregado muestra una casilla de copias por letra (por frasco: A, B, C…) o por taco en los otros nombres. Ejemplo: A ×2, B con las «Copias» generales y C ×0 para no imprimirla.\n- En el lote **endoscópico**, el texto libre «HE» de la plantilla cambia a **GM** (Giemsa) o **AB** (azul alcián) según la etiqueta, y el taco ya no repite la tinción.",
+  "pub_date": "2026-12-17T21:19:23.823Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaWNRbURoT1dRcGdNUHhnajl4OEorY3pqcy81S2FlU0U1cngydkdZbmFFOWJpZXhFOGNmNDQyUjVkMGFFVEFOT0xQR0hFWE5FVlFJUUpvY01QdVdHNEZYSlYyblJVdWc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTQwMTg5CWZpbGU6R2VzdGnDs24gQVBBIC0gVGllbXBvcyBkZSByZXNwdWVzdGFfMC40LjExX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjQuMTEKbWcxOU9yVVBGdjlaR2MwZlQ5MkVCMXh0ZnhoaGRvNnAwREhMeDBIN1JjckJpeFAxNE9iL2ZEQ3lwTzFNeHpML3ZkRXZuMkxGMjhJQjVrZXppU2x6Q3c9PQo=",
-      "url": "https://api.github.com/repos/SPxMM3R1/gestion-apa-actualizaciones/releases/assets/897747226"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaWNRbURoT1dRcGp4eEdCOHFmZ0JaeERYd0FjQlFRdTBocUFMK3ZPVUpaeG9rYm8vZ3E0TVU5azVBaDhML0hoSzFvRUdHZlVoc3krcktBSTJ5bkV1akwrbjFBbG9RVmcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTQyMzU4CWZpbGU6R2VzdGnDs24gQVBBIC0gVGllbXBvcyBkZSByZXNwdWVzdGFfMC40LjEyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjQuMTIKMlo5RllydG95ckNQZWF1U3Rtcko3dEFyOEpiN0lSZGpWN1lVbXJHZzhxeEg2UmVVMmg4UnFod2pGd25Zd01FVVlkRmJFTXpIM29LTjBRb1pmSW9mREE9PQo=",
+      "url": "https://api.github.com/repos/SPxMM3R1/gestion-apa-actualizaciones/releases/assets/897883831"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaWNRbURoT1dRcGdNUHhnajl4OEorY3pqcy81S2FlU0U1cngydkdZbmFFOWJpZXhFOGNmNDQyUjVkMGFFVEFOT0xQR0hFWE5FVlFJUUpvY01QdVdHNEZYSlYyblJVdWc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTQwMTg5CWZpbGU6R2VzdGnDs24gQVBBIC0gVGllbXBvcyBkZSByZXNwdWVzdGFfMC40LjExX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjQuMTEKbWcxOU9yVVBGdjlaR2MwZlQ5MkVCMXh0ZnhoaGRvNnAwREhMeDBIN1JjckJpeFAxNE9iL2ZEQ3lwTzFNeHpML3ZkRXZuMkxGMjhJQjVrZXppU2x6Q3c9PQo=",
-      "url": "https://api.github.com/repos/SPxMM3R1/gestion-apa-actualizaciones/releases/assets/897747226"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaWNRbURoT1dRcGp4eEdCOHFmZ0JaeERYd0FjQlFRdTBocUFMK3ZPVUpaeG9rYm8vZ3E0TVU5azVBaDhML0hoSzFvRUdHZlVoc3krcktBSTJ5bkV1akwrbjFBbG9RVmcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTQyMzU4CWZpbGU6R2VzdGnDs24gQVBBIC0gVGllbXBvcyBkZSByZXNwdWVzdGFfMC40LjEyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjQuMTIKMlo5RllydG95ckNQZWF1U3Rtcko3dEFyOEpiN0lSZGpWN1lVbXJHZzhxeEg2UmVVMmg4UnFod2pGd25Zd01FVVlkRmJFTXpIM29LTjBRb1pmSW9mREE9PQo=",
+      "url": "https://api.github.com/repos/SPxMM3R1/gestion-apa-actualizaciones/releases/assets/897883831"
     }
   }
 }
