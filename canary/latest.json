@@ -1,15 +1,15 @@
 {
-  "version": "0.4.7",
-  "notes": "### Estadísticas\n\n- Especímenes puede seguir completando un Excel de conteo existente: se elige en «Excel de conteo» y **«Agregar folios nuevos»** suma a la hoja del año solo los folios que todavía no están. Las filas existentes (incluidas las correcciones a mano) y las otras hojas no se tocan; el resumen, el detalle mensual y la proyección quedan como lo que había más lo nuevo.\n- Antes de escribir queda una copia «(respaldo).xlsx» junto al archivo, y si el Excel está abierto no se escribe nada.\n- El listado «test.xls» ahora se llama **«Externos»**.",
-  "pub_date": "2026-12-17T12:19:21.378Z",
+  "version": "0.4.8",
+  "notes": "### Informes\n\n- **«Editar formato» ahora se edita directamente sobre la hoja de la vista previa**, como en Word: clic en un bloque para cambiar tamaño de letra, negrita y alineación (y el interlineado de macro y micro); clic en un espacio punteado y Enter/Borrar para agregar o quitar líneas en blanco; regla para los márgenes y la posición de los datos del paciente; «⇕ Firma y pie» se arrastra para subirla o bajarla.\n- Los textos fijos (rótulos como «ANTECEDENTE CLÍNICO:» o «AÑOS») se reescriben en la misma hoja. Los que la app vuelve a leer en los informes (folio, diagnóstico, firma y fechas) deben conservar su palabra clave.\n- Deshacer, Restaurar base, Ajustes precisos, Cancelar y Guardar formato. Con el formato base el Word sale igual que antes.\n\n### Estadísticas\n\n- El detalle mensual de Especímenes ya no queda cortado: se ven todas las columnas.\n- Nuevo botón **«Ver detalle por biopsia»**: abre una ventana grande con la tabla por folio igual que el Excel (tacos, láminas, técnicas especiales, IHQ, resumen, estado, revisión y nota), con buscador de folio y filtro «Solo para revisión».\n- El menú lateral marca «Especímenes» cuando la sección está abierta.",
+  "pub_date": "2026-12-17T13:31:02.979Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaWNRbURoT1dRcHJLQk9JUytrN1ZUdnk1OWdDNENOa1o5QWlURnEvNEdQY3kvZVU4eGNrcWNuMVNNN0tLWXBGYjdxaTBDZUtBTEQ3dkEwdk83NVRtQktOYWZ1U0VWT0F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTA5OTU2CWZpbGU6R2VzdGnDs24gQVBBIC0gVGllbXBvcyBkZSByZXNwdWVzdGFfMC40LjdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNC43ClVsQlVTNWR0MStvOGhuZ2NITXJMYkxPa1FSK3NsUWRIbVdlTUVpY2VTRmQyRmkzdHY5ODJmZTZTbUtEY3dmMWRnbGh5d2FzNFlvbSs0MFJWeEFtYUN3PT0K",
-      "url": "https://api.github.com/repos/SPxMM3R1/gestion-apa-actualizaciones/releases/assets/895701922"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaWNRbURoT1dRcGhXRE8xVExja1l5bi9YaXUwNldXSWVXanpZVTlwRE41cUVRVjZUWWF5WU5CR0lNUkJZRjUveWVPSXhUMjNxMmtnMWoyNGwwUElGMU5BOVBaaHk1c2dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTE0MjU3CWZpbGU6R2VzdGnDs24gQVBBIC0gVGllbXBvcyBkZSByZXNwdWVzdGFfMC40LjhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNC44CkcrTDF5NFg4WUxlb1dFK1htS0FHbWVMeEo5L3pQYkpackQxWWEvaGRjdnMweTJVd3JQMXpwQXMxaGpoY1RRVGppTHpScmhHMTBPYWhLTVFQWnkzUENRPT0K",
+      "url": "https://api.github.com/repos/SPxMM3R1/gestion-apa-actualizaciones/releases/assets/895977604"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaWNRbURoT1dRcHJLQk9JUytrN1ZUdnk1OWdDNENOa1o5QWlURnEvNEdQY3kvZVU4eGNrcWNuMVNNN0tLWXBGYjdxaTBDZUtBTEQ3dkEwdk83NVRtQktOYWZ1U0VWT0F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTA5OTU2CWZpbGU6R2VzdGnDs24gQVBBIC0gVGllbXBvcyBkZSByZXNwdWVzdGFfMC40LjdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNC43ClVsQlVTNWR0MStvOGhuZ2NITXJMYkxPa1FSK3NsUWRIbVdlTUVpY2VTRmQyRmkzdHY5ODJmZTZTbUtEY3dmMWRnbGh5d2FzNFlvbSs0MFJWeEFtYUN3PT0K",
-      "url": "https://api.github.com/repos/SPxMM3R1/gestion-apa-actualizaciones/releases/assets/895701922"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaWNRbURoT1dRcGhXRE8xVExja1l5bi9YaXUwNldXSWVXanpZVTlwRE41cUVRVjZUWWF5WU5CR0lNUkJZRjUveWVPSXhUMjNxMmtnMWoyNGwwUElGMU5BOVBaaHk1c2dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTE0MjU3CWZpbGU6R2VzdGnDs24gQVBBIC0gVGllbXBvcyBkZSByZXNwdWVzdGFfMC40LjhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNC44CkcrTDF5NFg4WUxlb1dFK1htS0FHbWVMeEo5L3pQYkpackQxWWEvaGRjdnMweTJVd3JQMXpwQXMxaGpoY1RRVGppTHpScmhHMTBPYWhLTVFQWnkzUENRPT0K",
+      "url": "https://api.github.com/repos/SPxMM3R1/gestion-apa-actualizaciones/releases/assets/895977604"
     }
   }
 }
