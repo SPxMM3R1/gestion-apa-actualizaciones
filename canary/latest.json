@@ -1,15 +1,15 @@
 {
-  "version": "0.4.9",
-  "notes": "### Informes\n\n- **«Editar formato» ahora se usa como Word**: la hoja queda editable sin marcos; se pone el cursor o se selecciona texto (también varios bloques) y la barra cambia tamaño, negrita, alineación e interlineado.\n- Atajos de Word: Ctrl+N negrita, Ctrl+Q/T/D/J alineación, Ctrl+] y Ctrl+[ tamaño, Ctrl+Z / Ctrl+Y deshacer y rehacer, Ctrl+G guardar.\n- Enter agrega y Borrar quita líneas en blanco; los textos fijos se reescriben escribiendo encima; botón ¶ muestra las marcas de párrafo; regla al estilo de Word.",
-  "pub_date": "2026-12-17T16:36:24.094Z",
+  "version": "0.4.10",
+  "notes": "### Informes\n\n- **Cada punto de la hoja se puede mover** en «Editar formato»: INFORME y FECHA, título, datos del paciente, títulos y texto de macro, micro y diagnóstico tienen su barrita «⇕» para subirlos o bajarlos, y Enter / Borrar agregan o quitan espacio en cualquier parte.\n- Nuevo «Espacio entre párrafos» del macro y microscópico en la barra. Con el formato base el Word sale igual que antes.\n- El **diagnóstico se escribe siempre en mayúsculas** (al tipear, en la vista previa y en el Word).\n- El **Word se guarda con el folio y el nombre completo** («B26-3104 NOMBRE APELLIDOS.docx»). Si había un Word del folio con otro nombre, se reemplaza y el anterior queda en «Versiones anteriores».",
+  "pub_date": "2026-12-17T17:36:04.567Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaWNRbURoT1dRcGxDUXBWOUVJTXBGUXY4MkM2RFdYV2dHL0hQODJ5cFRtTHlURjRncCs1NXBaTmJDUUhDaWswZEx5bVRtYml1VHJYZ3VhN01pZ0NkcmgvVlpFMnlHY2djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTI1Mzc4CWZpbGU6R2VzdGnDs24gQVBBIC0gVGllbXBvcyBkZSByZXNwdWVzdGFfMC40LjlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNC45CkpxWTltS0t3SHNLeHA0dmx1WTBMOGdrVlo0VnY1UFZydFJ6QTJIQUxXQ3FZN0tZTU1hYldjT2IyL1JOVWZjRk42aWk0WjRJTUtSdzhwT09QRnpaekFnPT0K",
-      "url": "https://api.github.com/repos/SPxMM3R1/gestion-apa-actualizaciones/releases/assets/896742727"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaWNRbURoT1dRcHM3SE5kZDNJRVlZdWdrcUt2WStQa0k3cU40NzFuYWV2MGpGenpsN0w5OGJ1WFNWTER4ZUdGYTN0bUIzWWg5L1E0S2oyMW1YUFZRT3JQZm1aQVY5MHdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTI4OTU4CWZpbGU6R2VzdGnDs24gQVBBIC0gVGllbXBvcyBkZSByZXNwdWVzdGFfMC40LjEwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjQuMTAKVnB3cWhUV3h0SysvOUNjQWUwTHpSSURnNUZOYnhJQVlzazdLa0dEb1pESlNqaVdQNW9pQkxGVzFpL1lTeEhJc1lqTjFuZWwzN0JzWmNsNmpVN3I1RFE9PQo=",
+      "url": "https://api.github.com/repos/SPxMM3R1/gestion-apa-actualizaciones/releases/assets/896996233"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaWNRbURoT1dRcGxDUXBWOUVJTXBGUXY4MkM2RFdYV2dHL0hQODJ5cFRtTHlURjRncCs1NXBaTmJDUUhDaWswZEx5bVRtYml1VHJYZ3VhN01pZ0NkcmgvVlpFMnlHY2djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTI1Mzc4CWZpbGU6R2VzdGnDs24gQVBBIC0gVGllbXBvcyBkZSByZXNwdWVzdGFfMC40LjlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNC45CkpxWTltS0t3SHNLeHA0dmx1WTBMOGdrVlo0VnY1UFZydFJ6QTJIQUxXQ3FZN0tZTU1hYldjT2IyL1JOVWZjRk42aWk0WjRJTUtSdzhwT09QRnpaekFnPT0K",
-      "url": "https://api.github.com/repos/SPxMM3R1/gestion-apa-actualizaciones/releases/assets/896742727"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaWNRbURoT1dRcHM3SE5kZDNJRVlZdWdrcUt2WStQa0k3cU40NzFuYWV2MGpGenpsN0w5OGJ1WFNWTER4ZUdGYTN0bUIzWWg5L1E0S2oyMW1YUFZRT3JQZm1aQVY5MHdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTI4OTU4CWZpbGU6R2VzdGnDs24gQVBBIC0gVGllbXBvcyBkZSByZXNwdWVzdGFfMC40LjEwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjQuMTAKVnB3cWhUV3h0SysvOUNjQWUwTHpSSURnNUZOYnhJQVlzazdLa0dEb1pESlNqaVdQNW9pQkxGVzFpL1lTeEhJc1lqTjFuZWwzN0JzWmNsNmpVN3I1RFE9PQo=",
+      "url": "https://api.github.com/repos/SPxMM3R1/gestion-apa-actualizaciones/releases/assets/896996233"
     }
   }
 }
