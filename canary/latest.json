@@ -1,15 +1,15 @@
 {
-  "version": "0.4.12",
-  "notes": "### Etiquetas\n\n- **Copias por taco en el lote**: cada folio agregado muestra una casilla de copias por letra (por frasco: A, B, C…) o por taco en los otros nombres. Ejemplo: A ×2, B con las «Copias» generales y C ×0 para no imprimirla.\n- En el lote **endoscópico**, el texto libre «HE» de la plantilla cambia a **GM** (Giemsa) o **AB** (azul alcián) según la etiqueta, y el taco ya no repite la tinción.",
-  "pub_date": "2026-12-17T21:19:23.823Z",
+  "version": "0.4.13",
+  "notes": "### Especímenes\n\n- **Aviso de novedades para fusionar**: indica cuántos informes nuevos hay en la carpeta sin procesar y cuántos folios faltan en el Excel de conteo; el botón muestra «Agregar folios nuevos (N)». En verde cuando todo está al día.\n\n### Fuentes al abrir la app\n\n- El Excel de estadística, el OCR de Entrega y la carpeta de informes PDF **se reintentan solos** (15 s, 30 s, 1 min y luego cada 2 min) si al abrir quedaron sin datos, aunque la actualización automática esté apagada.\n- Un equipo sin copia guardada lee el Excel de estadística al abrir aunque la actualización automática esté apagada.\n- Opciones ya no muestra el OCR de Entrega como listo si no se pudo leer.\n\n### Trazabilidad\n\n- Si el OCR de Entrega está vinculado pero sin datos, lo lee al buscar; si no puede, dice el motivo en vez de «carga el OCR».\n- La consulta se actualiza sola cuando llegan la estadística o el OCR.\n\n### Informes PDF\n\n- Una citología ingresada como B26 se asocia a su PDF C26 cuando el nombre del archivo trae el nombre del mismo paciente; desaparecen «Resultado informado sin PDF» y «Informe PDF sin caso».",
+  "pub_date": "2026-12-18T16:24:45.923Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaWNRbURoT1dRcGp4eEdCOHFmZ0JaeERYd0FjQlFRdTBocUFMK3ZPVUpaeG9rYm8vZ3E0TVU5azVBaDhML0hoSzFvRUdHZlVoc3krcktBSTJ5bkV1akwrbjFBbG9RVmcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTQyMzU4CWZpbGU6R2VzdGnDs24gQVBBIC0gVGllbXBvcyBkZSByZXNwdWVzdGFfMC40LjEyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjQuMTIKMlo5RllydG95ckNQZWF1U3Rtcko3dEFyOEpiN0lSZGpWN1lVbXJHZzhxeEg2UmVVMmg4UnFod2pGd25Zd01FVVlkRmJFTXpIM29LTjBRb1pmSW9mREE9PQo=",
-      "url": "https://api.github.com/repos/SPxMM3R1/gestion-apa-actualizaciones/releases/assets/897883831"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaWNRbURoT1dRcG9uc3FlZ2RnRVZxL1drUzVjVjFLRUtMdERIcGNYUXJRTXRYZS9tOUY5Q0Z5MFNraTlGTlRRdk9jekNmNk1idWpHdnpNMUFTYjh4WkNpTDc4bkZZTUE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjExMDc5CWZpbGU6R2VzdGnDs24gQVBBIC0gVGllbXBvcyBkZSByZXNwdWVzdGFfMC40LjEzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjQuMTMKVkMxNzV0b1JRNDlSc2lkNzZ3RGVTL3pjSUNQcHpNbzIzckZ3QjQ4K0VyblhPTHhOWXlQaGFqMkRxZ05FRnEwc0greHBINHpxV3A4VHI5b1BLR0tCQUE9PQo=",
+      "url": "https://api.github.com/repos/SPxMM3R1/gestion-apa-actualizaciones/releases/assets/901951182"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaWNRbURoT1dRcGp4eEdCOHFmZ0JaeERYd0FjQlFRdTBocUFMK3ZPVUpaeG9rYm8vZ3E0TVU5azVBaDhML0hoSzFvRUdHZlVoc3krcktBSTJ5bkV1akwrbjFBbG9RVmcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTQyMzU4CWZpbGU6R2VzdGnDs24gQVBBIC0gVGllbXBvcyBkZSByZXNwdWVzdGFfMC40LjEyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjQuMTIKMlo5RllydG95ckNQZWF1U3Rtcko3dEFyOEpiN0lSZGpWN1lVbXJHZzhxeEg2UmVVMmg4UnFod2pGd25Zd01FVVlkRmJFTXpIM29LTjBRb1pmSW9mREE9PQo=",
-      "url": "https://api.github.com/repos/SPxMM3R1/gestion-apa-actualizaciones/releases/assets/897883831"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaWNRbURoT1dRcG9uc3FlZ2RnRVZxL1drUzVjVjFLRUtMdERIcGNYUXJRTXRYZS9tOUY5Q0Z5MFNraTlGTlRRdk9jekNmNk1idWpHdnpNMUFTYjh4WkNpTDc4bkZZTUE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjExMDc5CWZpbGU6R2VzdGnDs24gQVBBIC0gVGllbXBvcyBkZSByZXNwdWVzdGFfMC40LjEzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjQuMTMKVkMxNzV0b1JRNDlSc2lkNzZ3RGVTL3pjSUNQcHpNbzIzckZ3QjQ4K0VyblhPTHhOWXlQaGFqMkRxZ05FRnEwc0greHBINHpxV3A4VHI5b1BLR0tCQUE9PQo=",
+      "url": "https://api.github.com/repos/SPxMM3R1/gestion-apa-actualizaciones/releases/assets/901951182"
     }
   }
 }
